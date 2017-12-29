@@ -1,5 +1,5 @@
 Welcome to the GitHub for Connect4AI.
-I just uploaded a first bet release. The ten bots are in a continuous full competition. I only implemented rules-based agents at this moment. The rules are:
+I just uploaded a first beta release. The ten bots are in a continuous full competition. I only implemented rules-based agents at this moment. The rules are:
 - random bot: just moves randomly
 - random avoider: if opponent can make Connect4, the bot will prevent this
 - random grabber: if bot can make Connect4, it will
